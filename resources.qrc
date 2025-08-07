@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/resources">
+        <file>roots.json</file>
+        <file>cheerRadish.gif</file>
+        <file>sandbox.json</file>
+    </qresource>
+</RCC>

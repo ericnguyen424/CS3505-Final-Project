@@ -1,0 +1,67 @@
+{
+  "roots": {
+    "pre": "Definition: before",
+    "dic": "Definition: say, speak",
+    "fer": "Definition: carry, bear",
+    "trans": "Definition: across",
+    "port": "Definition: carry",
+    "ex": "Definition: out",
+    "im": "Definition: in, into",
+    "spect": "Definition: look",
+    "dis": "Definition: apart, away",
+    "rupt": "Definition: break",
+    "re": "Definition: back, again"
+  },
+
+  "words": {
+    "predict": {
+      "definition": "to say before",
+      "roots": ["pre", "dic"]
+    },
+    "transfer": {
+      "definition": "to carry across",
+      "roots": ["trans", "fer"]
+    },
+    "transport": {
+      "definition": "to carry across",
+      "roots": ["trans", "port"]
+    },
+    "export": {
+      "definition": "to carry out",
+      "roots": ["ex", "port"]
+    },
+    "import": {
+      "definition": "to carry in",
+      "roots": ["im", "port"]
+    },
+    "inspect": {
+      "definition": "to look into",
+      "roots": ["in", "spect"]
+    },
+    "respect": {
+      "definition": "to look back",
+      "roots": ["re", "spect"]
+    },
+    "prospect": {
+      "definition": "to look forward",
+      "roots": ["pro", "spect"]
+    },
+    "disrupt": {
+      "definition": "to break apart",
+      "roots": ["dis", "rupt"]
+    },
+    "interrupt": {
+      "definition": "to break between",
+      "roots": ["inter", "rupt"]
+    },
+    "report": {
+     "definition": "carry information",
+     "roots": ["re","port"]
+    },
+    "refer": {
+      "definition": "to carry back",
+      "roots": ["re", "fer"]
+    }
+
+  }
+}

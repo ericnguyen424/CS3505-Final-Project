@@ -1,0 +1,153 @@
+{
+
+  "easy": [
+    {
+      "rootWord": "bene",
+      "definition": "Well, in the right way, honorably, rightly",
+      "description": "Part of Speech (Latin): adverb\nOrigin: Derived from the Latin adjective 'bonus', meaning 'good'. The word 'bene' evolved to describe doing something in a good or proper way.\n\nHistory & Classical Usage:\nIn classical Latin, 'bene' was commonly used to express that something was done well or properly. It often appeared in moral and practical contexts. For example:\n- bene facere – to do well\n- bene vivere – to live well\n- bene dicere – to speak well\n\nIt was a foundational word in Roman culture, used in speeches, philosophy, and everyday conversation to express approval and virtue.\n\nEvolution into Modern English:\nThrough French and ecclesiastical Latin influence, 'bene' became a common prefix in English during the Middle Ages and Renaissance. It retained its positive meaning and became part of many formal and academic words.",
+      "words": ["benefit", "benevolent", "benediction"],
+      "challengeWord": "beneficence",
+      "challengeDefinition": "the quality or state of doing or producing good; active goodness or kindness.",
+      "challengeWordParts": ["fic", "volent", "ficence"]
+    },
+    {
+      "rootWord": "vis",
+      "definition": "To see, sight, vision",
+      "description": "Part of Speech (Latin): noun (visus), verb (videre)\nOrigin: Derived from the Latin verb 'videre', meaning 'to see'. 'Visus' is the past participle meaning 'seen' or 'sight'.\n\nHistory & Classical Usage:\nIn classical texts, 'visus' often referred to the physical ability to see or the act of seeing. Roman philosophers also used the root metaphorically to represent understanding and enlightenment.\n\nEvolution into Modern English:\nWords like 'vision', 'visual', and 'vista' developed from the root, often used in science and art contexts to describe sight or clarity.",
+      "words": ["visual", "vision", "vista"],
+      "challengeWord": "visibility",
+      "challengeDefinition": "the state of being able to see or be seen; in metaphorical use, clarity or prominence of understanding.",
+      "challengeWordParts": ["ion", "ual", "ibility", "age"]
+    },
+    {
+      "rootWord": "port",
+      "definition": "To carry or bear",
+      "description": "Part of Speech (Latin): verb (portare)\nOrigin: From the Latin 'portare', meaning 'to carry'.\n\nHistory & Classical Usage:\nUsed widely in Roman society to describe carrying physical loads or responsibilities. Common phrases included 'portare arma' (to carry arms) and 'portare onus' (to bear a burden).\n\nEvolution into Modern English:\nThe root appears in many English words referring to movement or transport, such as 'export', 'import', and 'portable'.",
+      "words": ["transport", "portable", "export"],
+      "challengeWord": "transport",
+      "challengeDefinition": "behavior or bearing; the way someone carries or conducts themselves, especially with dignity.",
+      "challengeWordParts": ["able", "trans", "er", "folio"]
+    },
+    {
+      "rootWord": "aud",
+      "definition": "To hear or listen",
+      "description": "Part of Speech (Latin): verb (audire)\nOrigin: From the Latin verb 'audire', meaning 'to hear'.\n\nHistory & Classical Usage:\nIn Roman culture, 'audire' was commonly used in both literal and metaphorical contexts — from physical hearing to listening to advice or instruction. Roman senators and citizens were expected to 'audire' public speeches and legal arguments attentively.\n\nEvolution into Modern English:\nThis root led to many English words tied to hearing or listening, especially in law and performance, such as 'audible', 'audience', and 'audit'.",
+      "words": ["audible", "audience", "auditorium"],
+      "challengeWord": "audible",
+      "challengeDefinition": "able to be heard.",
+      "challengeWordParts": ["ible", "ory", "ence", "itor"]
+    },
+    {
+      "rootWord": "voc",
+      "definition": "To call or voice",
+      "description": "Part of Speech (Latin): verb (vocare)\nOrigin: From Latin 'vocare', meaning to call or summon.\n\nHistory & Classical Usage:\nHeavily used in religious, political, and legal contexts. 'Vox populi' (voice of the people) was a key phrase.\n\nEvolution into Modern English:\nForms the basis of words about speaking, calling, or professions.",
+      "words": ["vocal", "invoke", "advocate"],
+      "challengeWord": "vocate",
+      "challengeDefinition": "to call or summon someone, especially with a sense of purpose or duty.",
+      "challengeWordParts": ["pro", "ive", "ate", "tion"]
+    },
+    {
+      "rootWord": "tend",
+      "definition": "To stretch or extend",
+      "description": "Part of Speech (Latin): verb (tendere)\nOrigin: From Latin 'tendere', meaning to stretch, extend, or aim for.\n\nHistory & Classical Usage:\nUsed in war (drawing bows), metaphors, and philosophy (aiming toward a goal).\n\nEvolution into Modern English:\nAppears in many forms related to effort, intention, or physical stretching.",
+      "words": ["extend", "tension", "tendon"],
+      "challengeWord": "distend",
+      "challengeDefinition": "to swell or expand from internal pressure.",
+      "challengeWordParts": ["dis", "ion", "ive", "ex"]
+    },
+    {
+      "rootWord": "form",
+      "definition": "Shape, structure",
+      "description": "Part of Speech (Latin): noun (forma)\nOrigin: From Latin 'forma', meaning shape, appearance, or beauty.\n\nHistory & Classical Usage:\nUsed in artistic, architectural, and philosophical contexts — from ideal forms to actual structures.\n\nEvolution into Modern English:\nCommon in terms of design, creation, and formation.",
+      "words": ["reform", "uniform", "formation"],
+      "challengeWord": "transform",
+      "challengeDefinition": "to change something completely in form, appearance, or character, especially in a way that improves it.",
+      "challengeWordParts": ["con", "ity", "trans", "de"]
+    }
+  ],
+  "medium": [
+      {
+        "rootWord": "dict",
+        "definition": "To say or declare",
+        "description": "Part of Speech (Latin): verb (dicere)\nOrigin: From the Latin verb 'dicere', meaning to say or to speak.\n\nHistory & Classical Usage:\nFrequently used in legal and rhetorical contexts in Rome. Terms like 'dictum' (a formal pronouncement) were common in official speech.\n\nEvolution into Modern English:\nBecame the basis for many English words tied to speech, orders, or declarations, like 'predict', 'verdict', and 'dictionary'.",
+        "words": ["dictate", "predict", "dictionary"],
+        "challengeWord": "diction",
+        "challengeDefinition": "the choice and use of words and phrases in speech or writing; also refers to the clarity and distinctness of someone's speech.",
+        "challengeWordParts": ["ion", "ary", "pre", "re"]
+      },
+      {
+        "rootWord": "scrib",
+        "definition": "To write",
+        "description": "Part of Speech (Latin): verb (scribere)\nOrigin: From 'scribere', Latin for 'to write'.\n\nHistory & Classical Usage:\nWriting was a key skill for Roman scribes and administrators. Terms like 'scriba' referred to official clerks.\n\nEvolution into Modern English:\nModern English words include 'describe', 'manuscript', and 'inscription', all relating to writing or recording information.",
+        "words": ["scribe", "describe", "manuscript"],
+        "challengeWord": "scribble",
+        "challengeDefinition": "to write or draw",
+        "challengeWordParts": ["tion", "pre", "ble", "re"]
+      },
+      {
+        "rootWord": "cred",
+        "definition": "Root Word: cred\nMeaning: to believe, trust",
+        "description": "Part of Speech (Latin): verb (credere)\nOrigin: From 'credere', meaning 'to believe' or 'to entrust'.\n\nHistory & Classical Usage:\nRomans used 'credere' in both religious and social contexts — placing trust in deities, family, or financial transactions. Phrases like 'credo' (I believe) were foundational in both daily use and liturgical texts.\n\nEvolution into Modern English:\nThe root is found in words dealing with belief, trust, or credibility, like 'credit', 'credible', and 'creed'.",
+        "words": ["credit", "credible", "creed"],
+        "challengeWord": "credulous",
+        "challengeDefinition": "a tendency to be too ready to believe that something is real or true, often without sufficient evidence.",
+        "challengeWordParts": ["ulous", "ence", "ity", "al"]
+      },
+      {
+        "rootWord": "terr",
+        "definition": "Root Word: terr\nMeaning: earth, land",
+        "description": "Part of Speech (Latin): noun (terra)\nOrigin: From Latin 'terra', meaning earth or land.\n\nHistory & Classical Usage:\nUsed to refer to land ownership, geography, and mythology (e.g., Terra Mater).\n\nEvolution into Modern English:\nAppears in scientific, military, and ecological terms.",
+        "words": ["terrain", "territory", "terrestrial"],
+        "challengeWord": "territory",
+        "challengeDefinition": "originating or existing outside the Earth or its atmosphere.",
+        "challengeWordParts": ["extra", "al", "ory", "itory"]
+      },
+      {
+        "rootWord": "pel",
+        "definition": "Root Word: pel\nMeaning: to drive or push",
+        "description": "Part of Speech (Latin): verb (pellere)\nOrigin: From Latin 'pellere', meaning to drive or force out.\n\nHistory & Classical Usage:\nOften appeared in contexts of battle, movement, or motivation.\n\nEvolution into Modern English:\nFound in action-related words involving force or urgency.",
+        "words": ["propel", "repel", "compel"],
+        "challengeWord": "impel",
+        "challengeDefinition": "to drive or urge someone to take action or behave a certain way.",
+        "challengeWordParts": ["im", "ion", "ive", "ate"]
+      },
+      {
+        "rootWord": "temp",
+        "definition": "Root Word: temp\nMeaning: time",
+        "description": "Part of Speech (Latin): noun (tempus, temporis)\nOrigin: From Latin 'tempus', meaning time, season, or occasion.\n\nHistory & Classical Usage:\nUsed in poetry, philosophy, and military contexts to mark eras or timing of actions.\n\nEvolution into Modern English:\nUsed in words related to time and timing, including rhythm and scheduling.",
+        "words": ["temporary", "tempo", "contemporary"],
+        "challengeWord": "tempo",
+        "challengeDefinition": "the speed at which a passage of music is or should be played.",
+        "challengeWordParts": ["ex", "temp", "aneous", "o"]
+      }
+    ],
+  "hard": [
+    {
+      "rootWord": "jur",
+      "definition": "Law, right, justice",
+      "description": "Part of Speech (Latin): noun (juris)\nOrigin: From the Latin 'juris', meaning 'law'.\n\nHistory & Classical Usage:\nThe concept of law ('jus') was central to Roman society, affecting everything from politics to personal rights.\n\nEvolution into Modern English:\nThis root appears in words about law, justice, and rights, such as 'jurisdiction', 'jury', and 'jurisprudence'.",
+      "words": ["jurisdiction", "jury", "jurisprudence"],
+      "challengeWord": "jurisprudence",
+      "challengeDefinition": "the theory or philosophy of law.",
+      "challengeWordParts": ["isprudence", "ence", "ion"]
+    },
+    {
+      "rootWord": "sen",
+      "definition": "Old, aged",
+      "description": "Part of Speech (Latin): adjective (senex)\nOrigin: From Latin 'senex', meaning old or aged.\n\nHistory & Classical Usage:\nThe word 'senex' referred to elders, senior members of society who often had authority or respect.\n\nEvolution into Modern English:\nModern words derived from this root refer to age, wisdom, or seniority, such as 'senior', 'senility', and 'senate'.",
+      "words": ["senior", "senility", "senate"],
+      "challengeWord": "senescence",
+      "challengeDefinition": "the condition or process of aging, or the decline in functionality with age.",
+      "challengeWordParts": ["escence", "ence"]
+    },
+    {
+      "rootWord": "bene",
+      "definition": "Good, well",
+      "description": "Part of Speech (Latin): adjective (bonus)\nOrigin: Derived from 'bonus', meaning good, virtuous, or well.\n\nHistory & Classical Usage:\nThe root is deeply ingrained in Roman culture, where virtue and goodness were highly regarded.\n\nEvolution into Modern English:\nWords like 'benefit', 'benevolent', and 'benign' evolved from this root, representing goodness, kindness, or well-being.",
+      "words": ["beneficent", "benevolent", "benediction"],
+      "challengeWord": "beneficiary",
+      "challengeDefinition": "a person who receives something, often in a legal or formal sense, especially in regard to a will or trust.",
+      "challengeWordParts": ["ary", "ficiary", "ient"]
+    }
+  ]
+}
